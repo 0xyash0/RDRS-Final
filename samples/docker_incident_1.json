@@ -1,0 +1,565 @@
+{
+    "project": "RDRS",
+    "report_type": "Security Incident Report",
+    "generated_at": "2026-12-28T05:19:41.605732+00:00",
+    "incident_id": 1,
+    "incident_time": "2026-12-28T05:19:34.117649+00:00",
+    "threat_score": 95,
+    "severity": "CRITICAL",
+    "status": "OPEN",
+    "simulation_mode": true,
+    "signals": {
+        "rapid_encryption": true,
+        "mass_rename": true,
+        "high_entropy": true,
+        "cpu_spike": false,
+        "unknown_process": false
+    },
+    "affected_files": [
+        "data/sandbox/simulation_s02b8unu/test_0.locked",
+        "data/sandbox/simulation_s02b8unu/test_0.txt",
+        "data/sandbox/simulation_s02b8unu/test_1.locked",
+        "data/sandbox/simulation_s02b8unu/test_1.txt",
+        "data/sandbox/simulation_s02b8unu/test_10.txt",
+        "data/sandbox/simulation_s02b8unu/test_11.txt",
+        "data/sandbox/simulation_s02b8unu/test_12.txt",
+        "data/sandbox/simulation_s02b8unu/test_13.txt",
+        "data/sandbox/simulation_s02b8unu/test_14.txt",
+        "data/sandbox/simulation_s02b8unu/test_15.txt",
+        "data/sandbox/simulation_s02b8unu/test_16.txt",
+        "data/sandbox/simulation_s02b8unu/test_17.txt",
+        "data/sandbox/simulation_s02b8unu/test_18.txt",
+        "data/sandbox/simulation_s02b8unu/test_19.txt",
+        "data/sandbox/simulation_s02b8unu/test_2.locked",
+        "data/sandbox/simulation_s02b8unu/test_2.txt",
+        "data/sandbox/simulation_s02b8unu/test_20.txt",
+        "data/sandbox/simulation_s02b8unu/test_21.txt",
+        "data/sandbox/simulation_s02b8unu/test_22.txt",
+        "data/sandbox/simulation_s02b8unu/test_23.txt",
+        "data/sandbox/simulation_s02b8unu/test_24.txt",
+        "data/sandbox/simulation_s02b8unu/test_3.locked",
+        "data/sandbox/simulation_s02b8unu/test_3.txt",
+        "data/sandbox/simulation_s02b8unu/test_4.locked",
+        "data/sandbox/simulation_s02b8unu/test_4.txt",
+        "data/sandbox/simulation_s02b8unu/test_5.locked",
+        "data/sandbox/simulation_s02b8unu/test_5.txt",
+        "data/sandbox/simulation_s02b8unu/test_6.locked",
+        "data/sandbox/simulation_s02b8unu/test_6.txt",
+        "data/sandbox/simulation_s02b8unu/test_7.locked",
+        "data/sandbox/simulation_s02b8unu/test_7.txt",
+        "data/sandbox/simulation_s02b8unu/test_8.locked",
+        "data/sandbox/simulation_s02b8unu/test_8.txt",
+        "data/sandbox/simulation_s02b8unu/test_9.locked",
+        "data/sandbox/simulation_s02b8unu/test_9.txt"
+    ],
+    "evidence_files": [
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_0.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_1.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_10.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_11.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_12.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_13.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_14.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_15.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_16.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_17.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_18.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_19.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_2.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_20.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_21.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_22.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_23.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_24.txt",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_3.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_4.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_5.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_6.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_7.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_8.locked",
+        "data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_9.locked"
+    ],
+    "evidence_files_verified": 25,
+    "suspect_process": null,
+    "process_attribution": "Not verified",
+    "timeline": [
+        {
+            "timestamp": "2026-12-28T05:19:28.995366+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_0.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_0.txt",
+            "extension": ".txt",
+            "entropy": 7.9916
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.115933+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_1.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_1.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.131687+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_1.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_1.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.236623+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_2.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_2.txt",
+            "extension": ".txt",
+            "entropy": 7.9904
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.250771+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_2.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_2.txt",
+            "extension": ".txt",
+            "entropy": 7.9904
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.357700+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_3.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_3.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.372458+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_3.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_3.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.478502+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_4.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_4.txt",
+            "extension": ".txt",
+            "entropy": 7.9907
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.502509+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_4.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_4.txt",
+            "extension": ".txt",
+            "entropy": 7.9907
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.598779+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_5.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_5.txt",
+            "extension": ".txt",
+            "entropy": 7.991
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.622030+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_5.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_5.txt",
+            "extension": ".txt",
+            "entropy": 7.991
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.719611+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_6.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_6.txt",
+            "extension": ".txt",
+            "entropy": 7.9912
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.743878+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_6.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_6.txt",
+            "extension": ".txt",
+            "entropy": 7.9912
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.839604+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_7.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_7.txt",
+            "extension": ".txt",
+            "entropy": 7.9906
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.864799+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_7.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_7.txt",
+            "extension": ".txt",
+            "entropy": 7.9906
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.960194+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_8.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_8.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:29.985184+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_8.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_8.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.080930+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_9.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_9.txt",
+            "extension": ".txt",
+            "entropy": 7.9918
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.095014+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_9.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_9.txt",
+            "extension": ".txt",
+            "entropy": 7.9918
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.201498+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_10.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_10.txt",
+            "extension": ".txt",
+            "entropy": 7.9913
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.228871+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_10.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_10.txt",
+            "extension": ".txt",
+            "entropy": 7.9913
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.321903+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_11.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_11.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.337321+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_11.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_11.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.442521+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_12.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_12.txt",
+            "extension": ".txt",
+            "entropy": 7.9916
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.485337+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_12.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_12.txt",
+            "extension": ".txt",
+            "entropy": 7.9916
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.562577+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_13.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_13.txt",
+            "extension": ".txt",
+            "entropy": 7.9896
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.584031+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_13.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_13.txt",
+            "extension": ".txt",
+            "entropy": 7.9896
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.683135+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_14.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_14.txt",
+            "extension": ".txt",
+            "entropy": 7.9911
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.713060+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_14.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_14.txt",
+            "extension": ".txt",
+            "entropy": 7.9911
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.803636+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_15.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_15.txt",
+            "extension": ".txt",
+            "entropy": 7.9895
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.824235+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_15.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_15.txt",
+            "extension": ".txt",
+            "entropy": 7.9895
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.923870+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_16.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_16.txt",
+            "extension": ".txt",
+            "entropy": 7.991
+        },
+        {
+            "timestamp": "2026-12-28T05:19:30.949294+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_16.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_16.txt",
+            "extension": ".txt",
+            "entropy": 7.991
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.044505+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_17.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_17.txt",
+            "extension": ".txt",
+            "entropy": 7.9915
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.070007+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_17.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_17.txt",
+            "extension": ".txt",
+            "entropy": 7.9915
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.165127+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_18.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_18.txt",
+            "extension": ".txt",
+            "entropy": 7.992
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.192759+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_18.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_18.txt",
+            "extension": ".txt",
+            "entropy": 7.992
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.285447+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_19.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_19.txt",
+            "extension": ".txt",
+            "entropy": 7.9896
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.312799+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_19.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_19.txt",
+            "extension": ".txt",
+            "entropy": 7.9896
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.406012+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_20.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_20.txt",
+            "extension": ".txt",
+            "entropy": 7.9897
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.426510+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_20.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_20.txt",
+            "extension": ".txt",
+            "entropy": 7.9897
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.526243+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_21.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_21.txt",
+            "extension": ".txt",
+            "entropy": 7.9889
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.548534+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_21.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_21.txt",
+            "extension": ".txt",
+            "entropy": 7.9889
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.646860+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_22.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_22.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.662547+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_22.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_22.txt",
+            "extension": ".txt",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.767086+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_23.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_23.txt",
+            "extension": ".txt",
+            "entropy": 7.9893
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.780312+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_23.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_23.txt",
+            "extension": ".txt",
+            "entropy": 7.9893
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.888451+00:00",
+            "event_type": "created",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_24.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_24.txt",
+            "extension": ".txt",
+            "entropy": 7.9902
+        },
+        {
+            "timestamp": "2026-12-28T05:19:31.904988+00:00",
+            "event_type": "modified",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_24.txt",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_24.txt",
+            "extension": ".txt",
+            "entropy": 7.9902
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.009356+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_0.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_0.txt",
+            "extension": ".locked",
+            "entropy": 7.9916
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.129912+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_1.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_1.txt",
+            "extension": ".locked",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.251122+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_2.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_2.txt",
+            "extension": ".locked",
+            "entropy": 7.9904
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.371351+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_3.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_3.txt",
+            "extension": ".locked",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.491661+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_4.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_4.txt",
+            "extension": ".locked",
+            "entropy": 7.9907
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.611847+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_5.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_5.txt",
+            "extension": ".locked",
+            "entropy": 7.991
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.732916+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_6.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_6.txt",
+            "extension": ".locked",
+            "entropy": 7.9912
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.854002+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_7.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_7.txt",
+            "extension": ".locked",
+            "entropy": 7.9906
+        },
+        {
+            "timestamp": "2026-12-28T05:19:33.974365+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_8.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_8.txt",
+            "extension": ".locked",
+            "entropy": 7.9899
+        },
+        {
+            "timestamp": "2026-12-28T05:19:34.095088+00:00",
+            "event_type": "moved",
+            "file_path": "data/sandbox/simulation_s02b8unu/test_9.locked",
+            "source_path": "data/sandbox/simulation_s02b8unu/test_9.txt",
+            "extension": ".locked",
+            "entropy": 7.9918
+        }
+    ],
+    "recommendations": [
+        "Investigate suspicious file activity.",
+        "Review affected files and associated processes.",
+        "Preserve evidence for further analysis.",
+        "Verify findings before taking action."
+    ]
+}

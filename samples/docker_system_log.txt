@@ -1,0 +1,5 @@
+2026-12-28 05:17:44.170 +00:00 | INFO     | __main__:main:116 - RDRS started
+2026-12-28 05:21:35.625 +00:00 | INFO     | __main__:main:151 - RDRS stopped
+2026-12-28 05:21:37.376 +00:00 | INFO     | __main__:main:116 - RDRS started
+2026-12-28 05:31:03.903 +00:00 | INFO     | __main__:main:151 - RDRS stopped
+2026-12-28 05:31:05.698 +00:00 | INFO     | __main__:main:116 - RDRS started

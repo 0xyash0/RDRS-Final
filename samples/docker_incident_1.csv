@@ -1,0 +1,137 @@
+﻿Section,Timestamp,Field,Value,File,Entropy
+Incident,,incident_id,1,,
+Incident,,incident_time,2026-12-28T05:19:34.117649+00:00,,
+Incident,,threat_score,95,,
+Incident,,severity,CRITICAL,,
+Incident,,status,OPEN,,
+Incident,,simulation_mode,True,,
+Incident,,process_attribution,Not verified,,
+Incident,,evidence_files_verified,25,,
+Signal,,rapid_encryption,True,,
+Signal,,mass_rename,True,,
+Signal,,high_entropy,True,,
+Signal,,cpu_spike,False,,
+Signal,,unknown_process,False,,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_0.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_0.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_1.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_1.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_10.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_11.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_12.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_13.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_14.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_15.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_16.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_17.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_18.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_19.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_2.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_2.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_20.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_21.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_22.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_23.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_24.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_3.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_3.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_4.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_4.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_5.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_5.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_6.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_6.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_7.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_7.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_8.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_8.txt,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_9.locked,
+Affected file,,,,data/sandbox/simulation_s02b8unu/test_9.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_0.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_1.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_10.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_11.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_12.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_13.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_14.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_15.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_16.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_17.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_18.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_19.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_2.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_20.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_21.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_22.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_23.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_24.txt,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_3.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_4.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_5.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_6.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_7.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_8.locked,
+Evidence,,,,data/quarantine/072ffac7bd7c4bbf857eed23da2f0ab9/simulation_s02b8unu/test_9.locked,
+Timeline,2026-12-28T05:19:28.995366+00:00,created,,data/sandbox/simulation_s02b8unu/test_0.txt,7.9916
+Timeline,2026-12-28T05:19:29.115933+00:00,created,,data/sandbox/simulation_s02b8unu/test_1.txt,7.9899
+Timeline,2026-12-28T05:19:29.131687+00:00,modified,,data/sandbox/simulation_s02b8unu/test_1.txt,7.9899
+Timeline,2026-12-28T05:19:29.236623+00:00,created,,data/sandbox/simulation_s02b8unu/test_2.txt,7.9904
+Timeline,2026-12-28T05:19:29.250771+00:00,modified,,data/sandbox/simulation_s02b8unu/test_2.txt,7.9904
+Timeline,2026-12-28T05:19:29.357700+00:00,created,,data/sandbox/simulation_s02b8unu/test_3.txt,7.9899
+Timeline,2026-12-28T05:19:29.372458+00:00,modified,,data/sandbox/simulation_s02b8unu/test_3.txt,7.9899
+Timeline,2026-12-28T05:19:29.478502+00:00,created,,data/sandbox/simulation_s02b8unu/test_4.txt,7.9907
+Timeline,2026-12-28T05:19:29.502509+00:00,modified,,data/sandbox/simulation_s02b8unu/test_4.txt,7.9907
+Timeline,2026-12-28T05:19:29.598779+00:00,created,,data/sandbox/simulation_s02b8unu/test_5.txt,7.991
+Timeline,2026-12-28T05:19:29.622030+00:00,modified,,data/sandbox/simulation_s02b8unu/test_5.txt,7.991
+Timeline,2026-12-28T05:19:29.719611+00:00,created,,data/sandbox/simulation_s02b8unu/test_6.txt,7.9912
+Timeline,2026-12-28T05:19:29.743878+00:00,modified,,data/sandbox/simulation_s02b8unu/test_6.txt,7.9912
+Timeline,2026-12-28T05:19:29.839604+00:00,created,,data/sandbox/simulation_s02b8unu/test_7.txt,7.9906
+Timeline,2026-12-28T05:19:29.864799+00:00,modified,,data/sandbox/simulation_s02b8unu/test_7.txt,7.9906
+Timeline,2026-12-28T05:19:29.960194+00:00,created,,data/sandbox/simulation_s02b8unu/test_8.txt,7.9899
+Timeline,2026-12-28T05:19:29.985184+00:00,modified,,data/sandbox/simulation_s02b8unu/test_8.txt,7.9899
+Timeline,2026-12-28T05:19:30.080930+00:00,created,,data/sandbox/simulation_s02b8unu/test_9.txt,7.9918
+Timeline,2026-12-28T05:19:30.095014+00:00,modified,,data/sandbox/simulation_s02b8unu/test_9.txt,7.9918
+Timeline,2026-12-28T05:19:30.201498+00:00,created,,data/sandbox/simulation_s02b8unu/test_10.txt,7.9913
+Timeline,2026-12-28T05:19:30.228871+00:00,modified,,data/sandbox/simulation_s02b8unu/test_10.txt,7.9913
+Timeline,2026-12-28T05:19:30.321903+00:00,created,,data/sandbox/simulation_s02b8unu/test_11.txt,7.9899
+Timeline,2026-12-28T05:19:30.337321+00:00,modified,,data/sandbox/simulation_s02b8unu/test_11.txt,7.9899
+Timeline,2026-12-28T05:19:30.442521+00:00,created,,data/sandbox/simulation_s02b8unu/test_12.txt,7.9916
+Timeline,2026-12-28T05:19:30.485337+00:00,modified,,data/sandbox/simulation_s02b8unu/test_12.txt,7.9916
+Timeline,2026-12-28T05:19:30.562577+00:00,created,,data/sandbox/simulation_s02b8unu/test_13.txt,7.9896
+Timeline,2026-12-28T05:19:30.584031+00:00,modified,,data/sandbox/simulation_s02b8unu/test_13.txt,7.9896
+Timeline,2026-12-28T05:19:30.683135+00:00,created,,data/sandbox/simulation_s02b8unu/test_14.txt,7.9911
+Timeline,2026-12-28T05:19:30.713060+00:00,modified,,data/sandbox/simulation_s02b8unu/test_14.txt,7.9911
+Timeline,2026-12-28T05:19:30.803636+00:00,created,,data/sandbox/simulation_s02b8unu/test_15.txt,7.9895
+Timeline,2026-12-28T05:19:30.824235+00:00,modified,,data/sandbox/simulation_s02b8unu/test_15.txt,7.9895
+Timeline,2026-12-28T05:19:30.923870+00:00,created,,data/sandbox/simulation_s02b8unu/test_16.txt,7.991
+Timeline,2026-12-28T05:19:30.949294+00:00,modified,,data/sandbox/simulation_s02b8unu/test_16.txt,7.991
+Timeline,2026-12-28T05:19:31.044505+00:00,created,,data/sandbox/simulation_s02b8unu/test_17.txt,7.9915
+Timeline,2026-12-28T05:19:31.070007+00:00,modified,,data/sandbox/simulation_s02b8unu/test_17.txt,7.9915
+Timeline,2026-12-28T05:19:31.165127+00:00,created,,data/sandbox/simulation_s02b8unu/test_18.txt,7.992
+Timeline,2026-12-28T05:19:31.192759+00:00,modified,,data/sandbox/simulation_s02b8unu/test_18.txt,7.992
+Timeline,2026-12-28T05:19:31.285447+00:00,created,,data/sandbox/simulation_s02b8unu/test_19.txt,7.9896
+Timeline,2026-12-28T05:19:31.312799+00:00,modified,,data/sandbox/simulation_s02b8unu/test_19.txt,7.9896
+Timeline,2026-12-28T05:19:31.406012+00:00,created,,data/sandbox/simulation_s02b8unu/test_20.txt,7.9897
+Timeline,2026-12-28T05:19:31.426510+00:00,modified,,data/sandbox/simulation_s02b8unu/test_20.txt,7.9897
+Timeline,2026-12-28T05:19:31.526243+00:00,created,,data/sandbox/simulation_s02b8unu/test_21.txt,7.9889
+Timeline,2026-12-28T05:19:31.548534+00:00,modified,,data/sandbox/simulation_s02b8unu/test_21.txt,7.9889
+Timeline,2026-12-28T05:19:31.646860+00:00,created,,data/sandbox/simulation_s02b8unu/test_22.txt,7.9899
+Timeline,2026-12-28T05:19:31.662547+00:00,modified,,data/sandbox/simulation_s02b8unu/test_22.txt,7.9899
+Timeline,2026-12-28T05:19:31.767086+00:00,created,,data/sandbox/simulation_s02b8unu/test_23.txt,7.9893
+Timeline,2026-12-28T05:19:31.780312+00:00,modified,,data/sandbox/simulation_s02b8unu/test_23.txt,7.9893
+Timeline,2026-12-28T05:19:31.888451+00:00,created,,data/sandbox/simulation_s02b8unu/test_24.txt,7.9902
+Timeline,2026-12-28T05:19:31.904988+00:00,modified,,data/sandbox/simulation_s02b8unu/test_24.txt,7.9902
+Timeline,2026-12-28T05:19:33.009356+00:00,moved,,data/sandbox/simulation_s02b8unu/test_0.locked,7.9916
+Timeline,2026-12-28T05:19:33.129912+00:00,moved,,data/sandbox/simulation_s02b8unu/test_1.locked,7.9899
+Timeline,2026-12-28T05:19:33.251122+00:00,moved,,data/sandbox/simulation_s02b8unu/test_2.locked,7.9904
+Timeline,2026-12-28T05:19:33.371351+00:00,moved,,data/sandbox/simulation_s02b8unu/test_3.locked,7.9899
+Timeline,2026-12-28T05:19:33.491661+00:00,moved,,data/sandbox/simulation_s02b8unu/test_4.locked,7.9907
+Timeline,2026-12-28T05:19:33.611847+00:00,moved,,data/sandbox/simulation_s02b8unu/test_5.locked,7.991
+Timeline,2026-12-28T05:19:33.732916+00:00,moved,,data/sandbox/simulation_s02b8unu/test_6.locked,7.9912
+Timeline,2026-12-28T05:19:33.854002+00:00,moved,,data/sandbox/simulation_s02b8unu/test_7.locked,7.9906
+Timeline,2026-12-28T05:19:33.974365+00:00,moved,,data/sandbox/simulation_s02b8unu/test_8.locked,7.9899
+Timeline,2026-12-28T05:19:34.095088+00:00,moved,,data/sandbox/simulation_s02b8unu/test_9.locked,7.9918
+Recommendation,,,Investigate suspicious file activity.,,
+Recommendation,,,Review affected files and associated processes.,,
+Recommendation,,,Preserve evidence for further analysis.,,
+Recommendation,,,Verify findings before taking action.,,

@@ -1,0 +1,1 @@
+2026-12-28 05:19:34.135 +00:00 | WARNING  | app.detectors.response:create_incident:107 - Incident 1 recorded. Evidence copied: 25 files.

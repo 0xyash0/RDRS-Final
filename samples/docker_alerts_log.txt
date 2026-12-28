@@ -1,0 +1,3 @@
+2026-12-28 05:19:31.311 +00:00 | WARNING  | app.detectors.response:generate_alert:33 - Suspicious activity detected. Threat score: 65/100
+2026-12-28 05:19:34.117 +00:00 | WARNING  | app.detectors.response:generate_alert:33 - Suspicious activity detected. Threat score: 95/100
+2026-12-28 05:20:34.481 +00:00 | WARNING  | app.detectors.response:generate_alert:33 - Suspicious activity detected. Threat score: 55/100
